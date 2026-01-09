@@ -1,0 +1,44 @@
+# ShopX E-Commerce - Git Ignore File
+
+# Configuration files with sensitive data
+config/config.php
+
+# Environment files
+.env
+.env.local
+
+# Database files
+*.sql.backup
+*.sql.gz
+
+# XAMPP/Apache logs
+*.log
+
+# PHP
+vendor/
+composer.phar
+
+# IDE and Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Temporary files
+*.tmp
+*.temp
+*.cache
+
+# User uploaded files (optional - uncomment if you don't want to track uploads)
+# assets/images/uploads/
+
+# Session files
+sessions/
+tmp/
